@@ -1,0 +1,10 @@
+flask
+reportlab
+scikit-learn
+joblib
+pymongo
+fastapi 
+uvicorn 
+scikit-learn 
+pandas
+requests
